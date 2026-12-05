@@ -7,14 +7,13 @@ export type CareerMetric = {
   source: string
 }
 
-// Requested display total, date-stamped in the interface. The club and
-// calendar-year splits remain a fixed 23 October 2026 snapshot; see STATS_NOTE.
-export const CAREER_GOALS = 985
+// Requested display total, date-stamped in the interface; see STATS_NOTE.
+export const CAREER_GOALS = 988
 export const CAREER_GOAL_TARGET = 1000
 export const CAREER_GOALS_REMAINING = CAREER_GOAL_TARGET - CAREER_GOALS
 export const CAREER_GOALS_PROGRESS = (CAREER_GOALS / CAREER_GOAL_TARGET) * 100
-export const CAREER_GOALS_DATE = '29 October 2026'
-export const CAREER_GOALS_DATE_SHORT = '29 Oct 2026'
+export const CAREER_GOALS_DATE = '5 December 2026'
+export const CAREER_GOALS_DATE_SHORT = '5 Dec 2026'
 export const CAREER_ASSISTS = 291
 
 export const CAREER_METRICS: CareerMetric[] = [
@@ -23,7 +22,7 @@ export const CAREER_METRICS: CareerMetric[] = [
     value: CAREER_GOALS,
     label: 'Senior career goals',
     detail: 'Club and country',
-    source: 'Fabrizio Romano / TNT Sports, 29 Oct 2026 · display figure',
+    source: 'Requested display figure, 5 Dec 2026',
   },
   {
     id: 'international',
@@ -95,10 +94,10 @@ export const GOALS_BY_TEAM: GoalBar[] = [
   },
   {
     team: 'Al Nassr',
-    goals: 135,
+    goals: 141,
     appearances: 159,
     color: '#f0c64c',
-    note: '2023–present · as of 23 Oct 2026',
+    note: '2023–present · goals as of 5 Dec 2026',
   },
   {
     team: 'Juventus',
@@ -153,8 +152,8 @@ export const CAREER_MILESTONES = [
   { value: '500', label: 'Career goals', year: '2015' },
   { value: '900', label: 'Career goals', year: '2024' },
   { value: '146', label: 'Portugal goals', year: 'Current' },
-  { value: String(CAREER_GOALS), label: 'Career goals', year: '29 Oct 2026' },
+  { value: String(CAREER_GOALS), label: 'Career goals', year: '5 Dec 2026' },
 ]
 
 export const STATS_NOTE =
-  'Senior first-team club football and full international caps only. Youth, reserve and unofficial matches are excluded. The 985 career-goal figure is dated 29 October 2026; other statistics and the club/calendar-year splits are a 23 October 2026 snapshot. Figures are compiled from public records and live totals can change after publication. Club and calendar-year splits may not sum to the latest career total.'
+  'Senior first-team club football and full international caps only. Youth, reserve and unofficial matches are excluded. The 988 career-goal figure and Al Nassr club-goal tally are dated 5 December 2026; other statistics and calendar-year splits are a 23 October 2026 snapshot. Figures are compiled from public records and live totals can change after publication.'

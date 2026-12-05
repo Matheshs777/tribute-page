@@ -132,17 +132,17 @@ export const TROPHIES: Trophy[] = [
     accent: '#f0d58a',
     years: ['2002–2026'],
     summary: `The numbers that keep moving: ${CAREER_GOALS} senior goals and counting.`,
-    detail: `Ronaldo is the all-time leading scorer in men’s international football with 146 goals and the all-time leading scorer in the UEFA Champions League with 140. His senior career total is shown as ${CAREER_GOALS} goals (${CAREER_GOALS_DATE}) in 1,342 appearances (23 October 2026). These are individual records, not team trophies.`,
+    detail: `Ronaldo is the all-time leading scorer in men’s international football with 146 goals and the all-time leading scorer in the UEFA Champions League with 140. His senior career total is shown as ${CAREER_GOALS} goals (${CAREER_GOALS_DATE}); the 1,342 appearance figure is a 23 October 2026 snapshot. These are individual records, not team trophies.`,
     breakdown: [
       `${CAREER_GOALS} senior career goals`,
       '146 international goals',
       '140 UEFA Champions League goals',
     ],
-    source: 'Reported goal figure, 29 Oct 2026; appearances, 23 Oct 2026',
+    source: 'Requested goal figure, 5 Dec 2026; appearances, 23 Oct 2026',
     sourceUrl:
       'https://www.espn.com/football/story/_/id/46751020/cristiano-ronaldo-goal-tracker-road-1000-career-goals',
   },
 ]
 
 export const TROPHY_ROOM_NOTE =
-  'The Ballon d’Or exhibit uses a community-made CC BY 4.0 model credited in the footer; the remaining forms are original procedural 3D interpretations. No official replicas are shown, and team and individual honours are deliberately kept separate. Trophy totals were last verified on 9 September 2026; the scoring-record figure is dated 29 October 2026.'
+  'The Ballon d’Or exhibit uses a community-made CC BY 4.0 model credited in the footer; the remaining forms are original procedural 3D interpretations. No official replicas are shown, and team and individual honours are deliberately kept separate. Trophy totals were last verified on 9 September 2026; the scoring-record figure is dated 5 December 2026.'

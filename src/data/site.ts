@@ -53,9 +53,9 @@ export const DATA_SOURCES = [
     note: 'Career tally context, October 2026.',
   },
   {
-    label: 'Fabrizio Romano — 985 career goals',
+    label: 'Fabrizio Romano — career-goal report',
     href: 'https://x.com/FabrizioRomano/status/2115892342003507326',
-    note: 'Reported after the Al-Nassr hat-trick, 29 October 2026.',
+    note: 'Reported after the Al-Nassr hat-trick, 29 October 2026; historical source.',
   },
 ]
 
