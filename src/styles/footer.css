@@ -536,6 +536,99 @@
   text-transform: uppercase;
 }
 
+.creator-credit {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+  padding: 1.1rem 0 1.5rem;
+  border-top: 1px solid var(--border-soft);
+}
+
+.creator-credit-text {
+  color: rgba(244, 241, 233, 0.6);
+  font-size: 0.55rem;
+  font-weight: 700;
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+}
+
+.creator-credit-name {
+  position: relative;
+  display: inline-block;
+  background-image: linear-gradient(
+    110deg,
+    var(--gold) 0%,
+    var(--gold) 43%,
+    var(--gold-bright) 50%,
+    var(--gold) 57%,
+    var(--gold) 100%
+  );
+  background-position: 100% 50%;
+  background-size: 250% 100%;
+  background-clip: text;
+  color: var(--gold);
+  -webkit-text-fill-color: transparent;
+}
+
+.creator-credit-name::after {
+  position: absolute;
+  right: 0;
+  bottom: -0.16em;
+  left: 0;
+  height: 1px;
+  background: var(--gold);
+  content: '';
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s var(--ease);
+}
+
+.creator-credit-name:hover::after,
+.creator-credit-name:focus-visible::after {
+  transform: scaleX(1);
+}
+
+.creator-credit-name:focus-visible,
+.creator-social-link:focus-visible {
+  outline: 2px solid var(--gold-bright);
+  outline-offset: 4px;
+}
+
+.creator-socials {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.creator-social-link {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  flex: 0 0 40px;
+  place-items: center;
+  border: 1px solid rgba(244, 241, 233, 0.2);
+  border-radius: 50%;
+  color: rgba(244, 241, 233, 0.72);
+  transition:
+    border-color 0.25s var(--ease),
+    color 0.25s var(--ease),
+    box-shadow 0.25s var(--ease),
+    transform 0.25s var(--ease);
+}
+
+.creator-social-link svg {
+  width: 20px;
+  height: 20px;
+}
+
+.creator-social-link:hover {
+  transform: translateY(-3px);
+  border-color: var(--gold);
+  color: var(--gold-bright);
+  box-shadow: 0 0 18px rgba(201, 162, 75, 0.2);
+}
+
 /* ---------------------------------------------------------
    Footer responsive
    --------------------------------------------------------- */
@@ -634,5 +727,22 @@
   .closing-signature {
     flex-direction: column;
     align-items: flex-start;
+  }
+
+  .creator-credit {
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .creator-credit-name {
+    background-position: 50% 50%;
+  }
+
+  .creator-social-link:hover {
+    transform: none;
+    box-shadow: none;
   }
 }
