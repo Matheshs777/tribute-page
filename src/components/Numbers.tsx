@@ -58,7 +58,7 @@ export function Numbers() {
               Goal figure dated {CAREER_GOALS_DATE}
             </p>
             <p>
-              {CAREER_GOALS} goals in 1,342 appearances. A ratio of 0.73 goals per game
+              {CAREER_GOALS} goals in 1,342 appearances. A ratio of 0.74 goals per game
               across twenty-four years at senior level.
             </p>
             <p className="numbers-head-source">Senior club and international football only.</p>

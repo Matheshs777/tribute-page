@@ -4,7 +4,7 @@ An independent, cinematic 3D tribute to Cristiano Ronaldo: career, records, trop
 
 ![CR7 — The Legend home screen](docs/preview.jpg)
 
-*Desktop home screen: 3D hero, career headline figures and the 988-goal milestone.*
+*Desktop home screen: 3D hero, career headline figures and the 989-goal milestone.*
 
 > **Not an official website.** This is a non-commercial fan project. It is not affiliated with, endorsed by, or sponsored by Cristiano Ronaldo, his representatives, any club, league, federation, or governing body. Photographs are used under their respective licences and credited in the interface. The 3D athlete and Ballon d'Or exhibit are community-made CC BY 4.0 models credited in the footer; every other trophy form is an original abstract interpretation. Nothing here is an official replica.
 
@@ -117,8 +117,8 @@ Career chapters, statistics, trophy exhibits, moments and photo credits live in 
 
 Figures were checked against public records and are dated in the interface:
 
-- **Career statistics:** 23 October 2026 baseline; career-goal total updated 5 December 2026
-  - 988 senior goals (requested display figure, dated 5 December 2026; other statistics dated 23 October 2026)
+- **Career statistics:** 23 October 2026 baseline; career-goal total updated 13 December 2026
+  - 989 senior goals (requested display figure, dated 13 December 2026; other statistics dated 23 October 2026)
   - 1,342 senior appearances
   - 291 assists
   - 234 Portugal caps

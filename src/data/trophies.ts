@@ -138,11 +138,11 @@ export const TROPHIES: Trophy[] = [
       '146 international goals',
       '140 UEFA Champions League goals',
     ],
-    source: 'Requested goal figure, 5 Dec 2026; appearances, 23 Oct 2026',
+    source: 'Requested goal figure, 13 Dec 2026; appearances, 23 Oct 2026',
     sourceUrl:
       'https://www.espn.com/football/story/_/id/46751020/cristiano-ronaldo-goal-tracker-road-1000-career-goals',
   },
 ]
 
 export const TROPHY_ROOM_NOTE =
-  'The Ballon d’Or exhibit uses a community-made CC BY 4.0 model credited in the footer; the remaining forms are original procedural 3D interpretations. No official replicas are shown, and team and individual honours are deliberately kept separate. Trophy totals were last verified on 9 September 2026; the scoring-record figure is dated 5 December 2026.'
+  'The Ballon d’Or exhibit uses a community-made CC BY 4.0 model credited in the footer; the remaining forms are original procedural 3D interpretations. No official replicas are shown, and team and individual honours are deliberately kept separate. Trophy totals were last verified on 9 September 2026; the scoring-record figure is dated 13 December 2026.'
