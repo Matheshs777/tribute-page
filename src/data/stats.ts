@@ -8,12 +8,12 @@ export type CareerMetric = {
 }
 
 // Requested display total, date-stamped in the interface; see STATS_NOTE.
-export const CAREER_GOALS = 989
+export const CAREER_GOALS = 991
 export const CAREER_GOAL_TARGET = 1000
 export const CAREER_GOALS_REMAINING = CAREER_GOAL_TARGET - CAREER_GOALS
 export const CAREER_GOALS_PROGRESS = (CAREER_GOALS / CAREER_GOAL_TARGET) * 100
-export const CAREER_GOALS_DATE = '13 December 2026'
-export const CAREER_GOALS_DATE_SHORT = '13 Dec 2026'
+export const CAREER_GOALS_DATE = '16 December 2026'
+export const CAREER_GOALS_DATE_SHORT = '16 Dec 2026'
 export const CAREER_ASSISTS = 291
 
 export const CAREER_METRICS: CareerMetric[] = [
@@ -22,7 +22,7 @@ export const CAREER_METRICS: CareerMetric[] = [
     value: CAREER_GOALS,
     label: 'Senior career goals',
     detail: 'Club and country',
-    source: 'Requested display figure, 13 Dec 2026',
+    source: 'Requested display figure, 16 Dec 2026',
   },
   {
     id: 'international',
@@ -94,10 +94,10 @@ export const GOALS_BY_TEAM: GoalBar[] = [
   },
   {
     team: 'Al Nassr',
-    goals: 142,
+    goals: 144,
     appearances: 159,
     color: '#f0c64c',
-    note: '2023–present · goals as of 13 Dec 2026',
+    note: '2023–present · goals as of 16 Dec 2026',
   },
   {
     team: 'Juventus',
@@ -145,15 +145,15 @@ export const GOALS_BY_YEAR: GoalYear[] = [
   { year: 2023, goals: 54 },
   { year: 2024, goals: 43 },
   { year: 2025, goals: 41 },
-  { year: 2026, goals: 26 },
+  { year: 2026, goals: 28 },
 ]
 
 export const CAREER_MILESTONES = [
   { value: '500', label: 'Career goals', year: '2015' },
   { value: '900', label: 'Career goals', year: '2024' },
   { value: '146', label: 'Portugal goals', year: 'Current' },
-  { value: String(CAREER_GOALS), label: 'Career goals', year: '13 Dec 2026' },
+  { value: String(CAREER_GOALS), label: 'Career goals', year: '16 Dec 2026' },
 ]
 
 export const STATS_NOTE =
-  'Senior first-team club football and full international caps only. Youth, reserve and unofficial matches are excluded. The 989 career-goal figure and Al Nassr club-goal tally are dated 13 December 2026; other statistics and calendar-year splits are a 23 October 2026 snapshot. Figures are compiled from public records and live totals can change after publication.'
+  'Senior first-team club football and full international caps only. Youth, reserve and unofficial matches are excluded. The 991 career-goal figure and Al Nassr club-goal tally are dated 16 December 2026; other statistics and calendar-year splits are a 23 October 2026 snapshot. Figures are compiled from public records and live totals can change after publication.'

@@ -202,7 +202,7 @@ export const CAREER_CHAPTERS: CareerChapter[] = [
     },
     stats: [
       { label: 'Appearances', value: '159' },
-      { label: 'Goals', value: '142' },
+      { label: 'Goals', value: '144' },
       { label: 'Saudi Pro League', value: '2025–26' },
     ],
     honours: [
@@ -210,7 +210,7 @@ export const CAREER_CHAPTERS: CareerChapter[] = [
       'Arab Club Champions Cup 2023',
       'Saudi Pro League top scorer 2023–24',
     ],
-    note: 'Al Nassr goals as of 13 December 2026; appearances as of 23 October 2026.',
+    note: 'Al Nassr goals as of 16 December 2026; appearances as of 23 October 2026.',
   },
   {
     id: 'portugal',
